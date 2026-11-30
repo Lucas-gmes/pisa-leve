@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pisa Leve — chinelos customizados para expressar seu estilo.">
+  <meta name="theme-color" content="#123b78">
+  <title>Pisa Leve — Seu estilo, seus passos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="logo" href="#home" data-scroll-top aria-label="Pisa Leve início">
+        <img class="logo-img" src="logo-pisa-leve.png" alt="Pisa Leve — Chinelos Customizados">
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" data-scroll-top aria-current="page">Home</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#colecao">Serviços</a>
+        <a href="#contato">Contato</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-pad" id="home">
+      <div class="container">
+        <div class="hero-split">
+          <div class="hero-visual">
+            <div class="hero-slides" id="heroSlides" aria-label="Galeria de chinelos customizados">
+              <img class="hero-slide active" src="chinelo-01.jpg" alt="Chinelo branco customizado com pérolas e conchas">
+              <img class="hero-slide" src="chinelo-02.jpg" alt="Chinelo rosa customizado com flores roxas e strass">
+              <img class="hero-slide" src="chinelo-03.jpg" alt="Chinelo verde customizado com pedrarias douradas e strass">
+              <img class="hero-slide" src="chinelo-04.jpg" alt="Chinelo preto customizado com contas escuras e brilho">
+              <img class="hero-slide" src="chinelo-05.jpg" alt="Chinelo estampa animal print com detalhes dourados">
+              <img class="hero-slide" src="chinelo-06.jpg" alt="Chinelo branco customizado com laços e flores lilás">
+              <img class="hero-slide" src="chinelo-07.jpg" alt="Chinelo rosa customizado com flores de pérolas">
+              <img class="hero-slide" src="chinelo-08.jpg" alt="Chinelo branco com amarração verde-água e pingente de concha">
+              <img class="hero-slide" src="chinelo-09.jpg" alt="Chinelo preto customizado com pingentes de patinha e strass">
+              <img class="hero-slide" src="chinelo-10.jpg" alt="Chinelo rosa customizado com tiras de strass e pedrarias">
+              <img class="hero-slide" src="chinelo-11.jpg" alt="Chinelo branco com amarração azul e pedras azul-turquesa">
+              <img class="hero-slide" src="chinelo-12.jpg" alt="Chinelo preto customizado com folhas de cristal e correntes">
+              <img class="hero-slide" src="chinelo-13.jpg" alt="Chinelo rosa claro com borboletas e tiras trabalhadas">
+              <img class="hero-slide" src="chinelo-14.jpg" alt="Chinelo marrom com amarração e pedras escuras com dourado">
+              <img class="hero-slide" src="chinelo-15.jpg" alt="Chinelo verde com tiras de pérolas e strass">
+              <img class="hero-slide" src="chinelo-16.jpg" alt="Chinelo bege com amarração e pedras cor de pérola com dourado">
+            </div>
+            <span class="slot-index" id="heroSlideCounter">01 / 16</span>
+            <div class="hero-dots" id="heroDots" role="tablist" aria-label="Selecionar imagem"></div>
+          </div>
+
+          <div class="hero-copy">
+            <p class="eyebrow">Feito para ser só seu</p>
+            <h1>Seu estilo.<br>Seus passos.</h1>
+            <p>Chinelos customizados, criados para acompanhar sua personalidade em cada detalhe.</p>
+            <button type="button" class="btn btn-red" id="openCatalogBtn">Descubra a coleção <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <p>PERSONALIDADE EM CADA PASSO</p>
+          <p>DESIGN AUTORAL <span>•</span> FEITO PARA VOCÊ</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto section-pad" id="sobre">
+      <div class="container manifesto-grid">
+        <p class="eyebrow">Nossa essência</p>
+        <div><h2>Não é só sobre<br>o que você veste.<br>É sobre <em>como você se expressa.</em></h2><p>Na Pisa Leve, cada escolha importa. Criamos possibilidades para que um item do dia a dia se transforme em uma extensão do seu estilo.</p></div>
+      </div>
+    </section>
+
+    <section class="details section-pad">
+      <div class="container">
+        <div class="details-heading"><p class="eyebrow">Por que Pisa Leve?</p><h2>Pequenos detalhes.<br><em>Uma grande diferença.</em></h2></div>
+        <div class="details-grid">
+          <article class="detail-card"><span>01 / IDENTIDADE</span><div class="detail-symbol">✳</div><h3>Do seu jeito</h3><p>Você escolhe o par que em você chama mais atenção.</p></article>
+          <article class="detail-card"><span>02 / CRIATIVIDADE</span><div class="detail-symbol">◌</div><h3>Sem fórmulas</h3><p>As combinações dos chinelos fazem com que você se sinta mais linda por onde passa.</p></article>
+          <article class="detail-card"><span>03 / CUIDADO</span><div class="detail-symbol">⌁</div><h3>Feito com atenção</h3><p>Ele foi feito com muita atenção para que você possa gostar e aproveitar.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection section-pad" id="colecao">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">Escolha o seu próximo favorito</p><h2>Feitos para<br><em>combinar com você.</em></h2></div>
+          <p class="heading-note">Explore algumas possibilidades.<br>O resultado final é seu.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-titulo="Essencial" data-img="produto-essencial.jpg" tabindex="0" role="button" aria-expanded="false" aria-label="Essencial: ver detalhes">
+            <div class="product-media">
+              <img src="produto-essencial.jpg" alt="Chinelo Essencial" loading="lazy" style="object-position:center 60%">
+              <span class="product-number">01</span>
+              <span class="product-hint">Toque para ver detalhes</span>
+              <div class="product-overlay">
+                <p class="product-overlay-text">Base preta com tiras revestidas de pérolas e listras brancas. Um clássico minimalista que combina com tudo, do dia a dia ao look mais elegante.</p>
+                <a class="product-overlay-link" href="#" data-wa-produto target="_blank" rel="noopener">Perguntar sobre este modelo <span>↗</span></a>
+              </div>
+            </div>
+            <div class="product-info"><div><h3>Essencial</h3><p>Minimalista e versátil</p></div><span class="product-arrow">↗</span></div>
+          </article>
+          <article class="product-card" data-titulo="Color Pop" data-img="produto-color-pop.jpg" tabindex="0" role="button" aria-expanded="false" aria-label="Color Pop: ver detalhes">
+            <div class="product-media">
+              <img src="produto-color-pop.jpg" alt="Chinelo Color Pop" loading="lazy" style="object-position:center 50%">
+              <span class="product-number">02</span>
+              <span class="product-hint">Toque para ver detalhes</span>
+              <div class="product-overlay">
+                <p class="product-overlay-text">Base azul vibrante com tiras amarelas e detalhes coloridos. Para quem quer alegria e cor em cada passo.</p>
+                <a class="product-overlay-link" href="#" data-wa-produto target="_blank" rel="noopener">Perguntar sobre este modelo <span>↗</span></a>
+              </div>
+            </div>
+            <div class="product-info"><div><h3>Color Pop</h3><p>Cor para sair do comum</p></div><span class="product-arrow">↗</span></div>
+          </article>
+          <article class="product-card" data-titulo="Autoral" data-img="produto-autoral.jpg" tabindex="0" role="button" aria-expanded="false" aria-label="Autoral: ver detalhes">
+            <div class="product-media">
+              <img src="produto-autoral.jpg" alt="Chinelo Autoral" loading="lazy" style="object-position:center 65%">
+              <span class="product-number">03</span>
+              <span class="product-hint">Toque para ver detalhes</span>
+              <div class="product-overlay">
+                <p class="product-overlay-text">Base preta com tiras de strass e um pingente de pantera dourada. Um detalhe marcante, com identidade própria.</p>
+                <a class="product-overlay-link" href="#" data-wa-produto target="_blank" rel="noopener">Perguntar sobre este modelo <span>↗</span></a>
+              </div>
+            </div>
+            <div class="product-info"><div><h3>Autoral</h3><p>Detalhes que contam histórias</p></div><span class="product-arrow">↗</span></div>
+          </article>
+        </div>
+        <div class="collection-bottom"><span>01 — 03 / POSSIBILIDADES</span></div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contato">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <p class="eyebrow light">Sua ideia começa aqui</p>
+            <h2>Agora vamos escolher<br><em>seu próximo par.</em></h2>
+            <p>Conte pra gente o que você imaginou. Vamos conversar sobre cores, detalhes e possibilidades.</p>
+            <a class="btn btn-light" href="https://wa.me/5511987212880" target="_blank" rel="noopener">Chamar no WhatsApp <span>↗</span></a>
+          </div>
+          <div class="contact-art contact-gallery" id="contactGallery" aria-label="Galeria de chinelos Pisa Leve"></div>
+        </div>
+        <div class="newsletter">
+          <div><p class="eyebrow">Fique por dentro</p><h3>Novidades no seu ritmo.</h3></div>
+          <form id="newsletterForm"><label class="sr-only" for="email">Seu e-mail</label><input id="email" type="email" placeholder="Seu melhor e-mail" required><button type="submit" aria-label="Enviar e-mail">↗</button></form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="#top" class="footer-logo">Pisa Leve</a>
+      <div class="footer-middle"><p>SEU ESTILO. SEUS PASSOS.</p><div class="footer-links"><a href="#top">Home</a><a href="#sobre">Sobre</a><a href="#colecao">Serviços</a><a href="#contato">Contato</a></div></div>
+      <div class="footer-bottom"><span>© 2026 PISA LEVE. TODOS OS DIREITOS RESERVADOS.</span><a href="#top">VOLTAR AO TOPO ↑</a></div>
+    </div>
+  </footer>
+  
+  <!-- Modal / Catálogo Detalhado da Coleção -->
+  <div class="catalog-modal" id="catalogModal" role="dialog" aria-modal="true" aria-labelledby="catalogModalTitle" hidden>
+    <div class="catalog-backdrop" id="closeCatalogBackdrop"></div>
+    <div class="catalog-dialog">
+      <header class="catalog-header">
+        <div>
+          <p class="eyebrow">Catálogo Completo</p>
+          <h2 id="catalogModalTitle">Chinelos em <em>detalhes.</em></h2>
+        </div>
+        <button type="button" class="catalog-close" id="closeCatalogBtn" aria-label="Fechar catálogo">✕</button>
+      </header>
+
+      <div class="catalog-body" id="catalogBody">
+        <!-- Grade de miniaturas -->
+        <div class="catalog-grid" id="catalogGrid"></div>
+
+        <!-- Visualização detalhada de um chinelo selecionado -->
+        <div class="catalog-detail" id="catalogDetail" hidden>
+          <button type="button" class="catalog-back" id="catalogBackBtn">← Voltar para todos os modelos</button>
+          <div class="catalog-detail-layout">
+            <div class="catalog-detail-media">
+              <img id="detailImg" src="" alt="">
+            </div>
+            <div class="catalog-detail-info">
+              <span class="catalog-detail-code" id="detailCode">01 / 15</span>
+              <h3 id="detailTitle">Nome do Modelo</h3>
+              <p class="catalog-detail-desc" id="detailDesc">Descrição detalhada do chinelo.</p>
+              <ul class="catalog-detail-specs" id="detailSpecs"></ul>
+              <div class="catalog-detail-actions">
+                <a class="btn btn-red" id="detailWhatsappBtn" href="https://wa.me/5511987212880" target="_blank" rel="noopener">Encomendar este modelo <span>↗</span></a>
+                <div class="catalog-nav-arrows">
+                  <button type="button" class="catalog-arrow-btn" id="detailPrevBtn" aria-label="Modelo anterior">← Anterior</button>
+                  <button type="button" class="catalog-arrow-btn" id="detailNextBtn" aria-label="Próximo modelo">Próximo →</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
